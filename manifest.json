@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Floating GIF Overlay",
+  "description": "Displays a configurable floating GIF overlay on every webpage.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "web_accessible_resources": [
+    {
+      "resources": ["gif/*"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

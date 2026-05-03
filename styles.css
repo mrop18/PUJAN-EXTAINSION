@@ -1,0 +1,69 @@
+#floating-gif-overlay-root {
+  position: fixed;
+  z-index: 2147483647;
+  pointer-events: auto;
+  animation: floatingGifFadeIn 260ms ease-out;
+}
+
+#floating-gif-overlay-root.floating-gif--bottom-right {
+  right: 16px;
+  bottom: 16px;
+}
+
+#floating-gif-overlay-root.floating-gif--bottom-left {
+  left: 16px;
+  bottom: 16px;
+}
+
+#floating-gif-overlay-root.floating-gif--top-right {
+  right: 16px;
+  top: 16px;
+}
+
+#floating-gif-overlay-root.floating-gif--top-left {
+  left: 16px;
+  top: 16px;
+}
+
+#floating-gif-overlay-root.floating-gif--top-center {
+  left: 50%;
+  top: 16px;
+  transform: translateX(-50%);
+}
+
+#floating-gif-overlay-root .floating-gif-button {
+  all: unset;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  /* border-radius: 14px; */
+  /* overflow: hidden; */
+  /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); */
+  transform: translateY(0);
+  transition: transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
+  opacity: 0.96;
+}
+
+#floating-gif-overlay-root .floating-gif-button:hover {
+  transform: translateY(-2px);
+  /* box-shadow: 0 14px 34px rgba(0, 0, 0, 0.3); */
+  opacity: 1;
+}
+
+#floating-gif-overlay-root .floating-gif-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@keyframes floatingGifFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

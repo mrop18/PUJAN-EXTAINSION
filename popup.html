@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Floating GIF Overlay</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 14px;
+        width: 280px;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+        background: #f4f7fb;
+        color: #1e293b;
+      }
+
+      .panel {
+        background: #ffffff;
+        border: 1px solid #dbe3ee;
+        border-radius: 12px;
+        padding: 12px;
+        box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+      }
+
+      .title {
+        margin: 0 0 10px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+
+      .label {
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      #toggleButton {
+        border: 0;
+        border-radius: 999px;
+        padding: 8px 12px;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+        color: #ffffff;
+      }
+
+      #positionSelect {
+        width: 100%;
+        border: 1px solid #c6d3e5;
+        border-radius: 8px;
+        padding: 8px;
+        font-size: 13px;
+        background: #ffffff;
+      }
+
+      .hint {
+        margin: 10px 0 0;
+        font-size: 11px;
+        color: #5b6b82;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="panel">
+      <h1 class="title">Floating GIF Overlay</h1>
+
+      <div class="row">
+        <span class="label">Overlay Status</span>
+        <button id="toggleButton" type="button">Loading...</button>
+      </div>
+
+      <label class="label" for="positionSelect">Position</label>
+      <select id="positionSelect">
+        <option value="bottom-right">Bottom Right</option>
+        <option value="bottom-left">Bottom Left</option>
+        <option value="top-right">Top Right</option>
+        <option value="top-left">Top Left</option>
+        <option value="top-center">Top Center</option>
+      </select>
+
+      <p class="hint">Changes are saved automatically.</p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
